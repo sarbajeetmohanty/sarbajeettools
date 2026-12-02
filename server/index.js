@@ -24,6 +24,7 @@ const SECURITY = {
   'x-frame-options': 'DENY',
   'referrer-policy': 'strict-origin-when-cross-origin',
   'cross-origin-opener-policy': 'same-origin',
+  'cross-origin-resource-policy': 'same-origin',
   'permissions-policy': 'camera=(), microphone=(), geolocation=(), payment=()',
   'content-security-policy':
     "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com https://www.instagram.com; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
@@ -31,7 +32,7 @@ const SECURITY = {
 
 const server = http.createServer(async (req, res) => {
   for (const [name, value] of Object.entries(SECURITY)) res.setHeader(name, value);
-  if (config.trustProxy && req.headers['x-forwarded-proto'] === 'https') {
+  if (/^https:/i.test(config.siteUrl) || (config.trustProxy && req.headers['x-forwarded-proto'] === 'https')) {
     res.setHeader('strict-transport-security', 'max-age=31536000; includeSubDomains');
   }
 

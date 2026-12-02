@@ -73,6 +73,9 @@ export default function (router) {
   router.post('/api/login', async ({ req, res, body }) => {
     const email = validEmail(body.email);
     rateLimit(`login:${clientIp(req)}:${email}`, 8, 15 * 60_000);
+    // Slow down guessing spread over many addresses or many accounts.
+    rateLimit(`login-account:${email}`, 25, 15 * 60_000);
+    rateLimit(`login-address:${clientIp(req)}`, 60, 15 * 60_000);
     const user = one('SELECT * FROM users WHERE email = ?', email);
     const ok = await checkPassword(String(body.password || ''), user?.pass_hash || `${'0'.repeat(32)}:${'0'.repeat(128)}`);
     if (!user || !ok) fail(401, 'Email or password is incorrect.');

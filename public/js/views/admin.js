@@ -95,7 +95,7 @@ export async function users(page, ctx) {
         <form class="stack">
           <label class="field">Name<input name="name" required maxlength="80"></label>
           <label class="field">Email<input name="email" type="email" required autocomplete="off"></label>
-          <label class="field">Temporary password (8+ characters)<input name="password" type="password" required minlength="8" autocomplete="new-password"></label>
+          <label class="field">Temporary password (10+ characters)<input name="password" type="password" required minlength="10" autocomplete="new-password"></label>
           ${owner ? html`<label class="field">Role<select name="role"><option value="user">User</option><option value="admin">Sub admin</option></select></label>` : ''}
           <label class="field" data-user>Plan<select name="plan_id">${planOptions('free')}</select></label>
           <div class="stack" data-admin hidden>
@@ -124,7 +124,7 @@ export async function users(page, ctx) {
     modal(
       html`<h2>New password for ${u.name}</h2>
         <form class="stack">
-          <label class="field">Temporary password (8+ characters)<input name="password" type="password" required minlength="8" autocomplete="new-password"></label>
+          <label class="field">Temporary password (10+ characters)<input name="password" type="password" required minlength="10" autocomplete="new-password"></label>
           <p class="muted">They will be signed out everywhere.</p>
           <div class="row end"><button class="btn primary" type="submit">Set password</button></div>
         </form>`,

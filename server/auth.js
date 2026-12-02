@@ -30,16 +30,24 @@ export const validEmail = (value) => {
   return email;
 };
 
+// Passwords that are guessed first. A long password built on one of these is still weak.
+const COMMON = ['password', 'passw0rd', 'qwerty', 'letmein', 'welcome', 'iloveyou', 'admin', 'login', 'abc123', '123456', '111111', '000000', 'monkey', 'dragon', 'football', 'india', 'sachin', 'krishna', 'shiva', 'hooksmith'];
+
 export const validPassword = (value) => {
-  if (typeof value !== 'string' || value.length < 8) fail(400, 'Password must be at least 8 characters.');
+  if (typeof value !== 'string' || value.length < 10) fail(400, 'Password must be at least 10 characters.');
   if (value.length > 200) fail(400, 'Password is too long.');
+  const flat = value.toLowerCase().replace(/[^a-z0-9]/g, '');
+  if (/^(.)\1+$/.test(flat) || '01234567890123456789'.includes(flat) || '98765432109876543210'.includes(flat) || 'abcdefghijklmnopqrstuvwxyz'.includes(flat) || COMMON.some((w) => flat === w || (flat.startsWith(w) && flat.length - w.length <= 3))) {
+    fail(400, 'That password is too easy to guess. Use a longer, less common one.');
+  }
   return value;
 };
 
 const sha = (s) => crypto.createHash('sha256').update(s).digest('hex');
 
 function cookie(req, value, maxAge) {
-  const secure = config.trustProxy && req.headers['x-forwarded-proto'] === 'https';
+  // Secure whenever the site address is https, or the proxy says the visit came over https.
+  const secure = /^https:/i.test(config.siteUrl) || (config.trustProxy && req.headers['x-forwarded-proto'] === 'https');
   return `${COOKIE}=${value}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${maxAge}${secure ? '; Secure' : ''}`;
 }
 
@@ -138,7 +146,7 @@ export const hasOwner = () => !!one(`SELECT 1 FROM users WHERE role = 'owner'`);
 
 export function setupCode() {
   if (hasOwner()) return null;
-  if (!fs.existsSync(codeFile)) fs.writeFileSync(codeFile, crypto.randomBytes(5).toString('hex').toUpperCase());
+  if (!fs.existsSync(codeFile)) fs.writeFileSync(codeFile, crypto.randomBytes(8).toString('hex').toUpperCase());
   return fs.readFileSync(codeFile, 'utf8').trim();
 }
 

@@ -26,10 +26,10 @@ async function refresh() {
 
 const field = (label, name, type, autocomplete = 'off', extra = '') =>
   html`<label class="field">${label}<input name="${name}" type="${type}" required autocomplete="${autocomplete}"
-    ${extra === 'min' ? html`minlength="8"` : ''}></label>`;
+    ${extra === 'min' ? html`minlength="10"` : ''}></label>`;
 
 const passwordField = (label, autocomplete) => html`<label class="field">${label}
-  <span class="password"><input name="password" type="password" required autocomplete="${autocomplete}" ${autocomplete === 'new-password' ? html`minlength="8"` : ''}>
+  <span class="password"><input name="password" type="password" required autocomplete="${autocomplete}" ${autocomplete === 'new-password' ? html`minlength="10"` : ''}>
   <button type="button" data-reveal aria-label="Show password" aria-pressed="false">${icon('eye')}</button></span></label>`;
 
 function authScreen(mode) {
@@ -40,14 +40,14 @@ function authScreen(mode) {
       page: 'Set up',
       title: 'Create the main admin',
       sub: 'A one-time step. The setup code is shown in the server terminal and saved in data/setup-code.txt.',
-      fields: () => [field('Setup code', 'code', 'text'), name(), email(), passwordField('Password (8+ characters)', 'new-password')],
+      fields: () => [field('Setup code', 'code', 'text'), name(), email(), passwordField('Password (10+ characters)', 'new-password')],
       action: 'Create main admin', endpoint: '/setup',
     },
     signup: {
       page: 'Create account',
       title: 'Create your account',
       sub: 'Free to start.',
-      fields: () => [name(), email(), passwordField('Password (8+ characters)', 'new-password')],
+      fields: () => [name(), email(), passwordField('Password (10+ characters)', 'new-password')],
       action: 'Create account', endpoint: '/signup',
       legal: true,
       foot: html`Already have an account? <a href="#/login">Sign in</a>`,

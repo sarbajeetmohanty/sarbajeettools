@@ -56,7 +56,7 @@ export async function account(page, ctx) {
     <div class="section"><h4>Change password</h4>
       <form class="card stack narrow-form" id="password">
         <label class="field">Current password<input name="current" type="password" required autocomplete="current-password"></label>
-        <label class="field">New password (8+ characters)<input name="next" type="password" required minlength="8" autocomplete="new-password"></label>
+        <label class="field">New password (10+ characters)<input name="next" type="password" required minlength="10" autocomplete="new-password"></label>
         <button class="btn primary" type="submit">Update password</button>
       </form>
     </div>
