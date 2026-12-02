@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing · {{APP_NAME}}</title>
+  <meta name="description" content="Start free. Plans for every volume, in rupees or dollars. One run writes a set of hooks or reviews one video.">
+  <link rel="canonical" href="{{SITE_URL}}/pricing">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{APP_NAME}}">
+  <meta property="og:title" content="Pricing · {{APP_NAME}}">
+  <meta property="og:description" content="Start free. Plans for every volume.">
+  <meta property="og:url" content="{{SITE_URL}}/pricing">
+  <meta property="og:image" content="{{SITE_URL}}/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/landing.css">
+  <script type="module" src="/js/landing.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+{{HEADER}}
+
+  <main id="main">
+    <section class="wrap page-hero">
+      <h1>Plans</h1>
+      <p class="lede">One run writes a set of hooks or reviews one video.</p>
+      <div class="currency" role="group" aria-label="Currency">
+        <button type="button" data-currency="INR" aria-pressed="false">₹ INR</button>
+        <button type="button" data-currency="USD" aria-pressed="false">$ USD</button>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="plans" id="plans" aria-live="polite"><p class="muted">Loading plans…</p></div>
+    </div>
+
+    <section class="band">
+      <div class="wrap">
+        <header class="head"><h2>Compare plans</h2></header>
+        <div class="compare-wrap"><table class="compare" id="compare"><tbody><tr><td>Loading…</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="band" id="faq">
+      <div class="wrap faq">
+        <header class="head"><h2>Questions</h2></header>
+        <div>
+          <details><summary>What is a run?</summary><p>One run writes 15 hooks, with a script if you ask for one. Reviewing one posted video also uses one run.</p></details>
+          <details><summary>Where do the reference reels come from?</summary><p>They are the reels the saved hooks were taken from. Fresh hooks have none.</p></details>
+          <details><summary>What do I add for a review?</summary><p>Your script, a screenshot of the retention graph, and numbers such as skip rate and views.</p></details>
+          <details><summary>Will it make me go viral?</summary><p>No tool can promise that. It helps you write stronger openings and learn from each post.</p></details>
+          <details><summary>How do I upgrade?</summary><p>Request a plan from your account and our team activates it. Online payment is not available yet.</p></details>
+          <details><summary>Is my work private?</summary><p>Your scripts and graphs show only in your account. They are processed by Google's Gemini service. Read the <a href="/privacy">privacy policy</a>.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap closer reveal">
+        <h2>Try it on your next reel.</h2>
+        <div class="closer-actions"><a class="btn accent large" href="/app#/signup">Start free</a><a class="text-link" href="/product">See the product</a></div>
+      </div>
+    </section>
+  </main>
+
+{{FOOTER}}
+</body>
+</html>

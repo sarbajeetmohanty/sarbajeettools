@@ -1,0 +1,83 @@
+{
+  "summary": {
+    "prompt_version": "2026-12-02.2",
+    "ran_at": "2026-12-01T20:41:15.210Z",
+    "topics": 3,
+    "finished": 3,
+    "judged": 3,
+    "avg_score": 76,
+    "avg_words": 12.1,
+    "banned_total": 0,
+    "repeated_openings_total": 2,
+    "long_hooks_total": 4,
+    "avg_seconds": 35
+  },
+  "rows": [
+    {
+      "id": 1,
+      "niche": "finance",
+      "language": "English",
+      "status": "done",
+      "seconds": 36,
+      "hooks": 15,
+      "avg_score": 81,
+      "top_score": 89,
+      "avg_words": 14.7,
+      "long_hooks": 4,
+      "banned": 0,
+      "repeated_openings": 0,
+      "sharpened": 5,
+      "judged": true,
+      "prompt_version": "2026-12-02.2",
+      "sample": [
+        "Being booked out for the next three months is actually keeping you broke.",
+        "Why is your calendar completely full, but your savings account is completely empty?",
+        "Divide what you made this month by the hours you actually worked. The number will shock you."
+      ]
+    },
+    {
+      "id": 2,
+      "niche": "finance",
+      "language": "Hinglish",
+      "status": "done",
+      "seconds": 32,
+      "hooks": 15,
+      "avg_score": 71,
+      "top_score": 82,
+      "avg_words": 12.3,
+      "long_hooks": 0,
+      "banned": 0,
+      "repeated_openings": 2,
+      "sharpened": 8,
+      "judged": true,
+      "prompt_version": "2026-12-02.2",
+      "sample": [
+        "Salary aate hi account mein sirf do din tikti hai, aur fir wahi zero balance status?",
+        "Mahine ki 10 tareekh aate hi bank balance rona kyun shuru kar deta hai?",
+        "Earning one lakh a month par fir bhi broke hona kaisa magic hai?"
+      ]
+    },
+    {
+      "id": 29,
+      "niche": "finance",
+      "language": "Odia",
+      "status": "done",
+      "seconds": 36,
+      "hooks": 15,
+      "avg_score": 75,
+      "top_score": 88,
+      "avg_words": 9.4,
+      "long_hooks": 0,
+      "banned": 0,
+      "repeated_openings": 0,
+      "sharpened": 8,
+      "judged": true,
+      "prompt_version": "2026-12-02.2",
+      "sample": [
+        "ଆପଣଙ୍କ ମେନ୍ ବ୍ୟାଙ୍କ ଡ୍ୟାସବୋର୍ଡରୁ ସଞ୍ଚୟ ଟଙ୍କା ଲୁଚାଇ ରଖନ୍ତୁ କାହିଁକି ଜାଣିଛନ୍ତି?",
+        "ଗୋଟିଏ ମାତ୍ର ବ୍ୟାଙ୍କ ଆକାଉଣ୍ଟରେ ସବୁ ଟଙ୍କା ରଖିବାର ଭୁଲ୍ କରୁଛନ୍ତି କି?",
+        "ଦରମା ମିଳିବା କ୍ଷଣି ଆପଣଙ୍କ ଆକାଉଣ୍ଟରୁ ଟଙ୍କା କୁଆଡ଼େ ଚାଲିଯାଏ?"
+      ]
+    }
+  ]
+}

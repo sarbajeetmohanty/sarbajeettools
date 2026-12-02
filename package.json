@@ -1,0 +1,14 @@
+{
+  "name": "hook-and-script",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hook reverse-engineering and generation SaaS",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

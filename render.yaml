@@ -1,0 +1,35 @@
+# Render Blueprint for Hooksmith. Push this folder to its own GitHub repo, then in Render choose New > Blueprint.
+# Secrets are not stored here: Render asks for the values marked sync: false when you create it.
+services:
+  - type: web
+    name: hooksmith
+    runtime: node
+    plan: starter            # a persistent disk needs a paid plan; the free plan loses the database on every restart
+    buildCommand: echo "no build step"
+    startCommand: npm start
+    healthCheckPath: /
+    disk:
+      name: hooksmith-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: 24
+      - key: HOST
+        value: 0.0.0.0
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DATA_DIR
+        value: /var/data
+      - key: APP_NAME
+        value: Hooksmith
+      - key: SITE_URL
+        sync: false          # for example https://hooksmith.onrender.com, or your own domain
+      - key: CONTACT_EMAIL
+        sync: false
+      - key: LEGAL_NAME
+        sync: false
+      - key: GEMINI_API_KEYS
+        sync: false
+      - key: APIFY_TOKENS
+        sync: false

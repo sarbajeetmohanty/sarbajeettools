@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · {{APP_NAME}}</title>
+  <meta name="description" content="What {{APP_NAME}} collects, why, who receives it, and how to download or delete it.">
+  <link rel="canonical" href="{{SITE_URL}}/privacy">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/landing.css">
+  <script type="module" src="/js/landing.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+{{HEADER}}
+
+  <main class="doc" id="main">
+    <h1>Privacy policy</h1>
+    <p class="updated">Last updated 1 December 2026</p>
+
+    <p style="margin-top:28px">{{LEGAL_NAME}} ("we") operates {{APP_NAME}}. This page explains what the service stores, why, who receives it, and the choices you have.</p>
+
+    <h2>What we store</h2>
+    <ul>
+      <li><b>Account details:</b> your name, email address, plan, and the date you last signed in. Your password is stored only as a salted hash.</li>
+      <li><b>What you submit:</b> topics, scripts, audience notes and settings, together with the research and hooks produced from them.</li>
+      <li><b>Your results and profile:</b> the hooks you mark as posted with their views, and the creator profile you fill in (what you make, who watches, how you sound). They guide your later results.</li>
+      <li><b>Video reviews:</b> the script, numbers (such as skip rate), notes and retention graph picture you add, the analysis of them, and a summary of what works for you that guides your later results.</li>
+      <li><b>Hooks and formats saved by administrators</b>, their reference links and analysis. Lessons from reviews an administrator chooses to share may guide other people's results.</li>
+      <li><b>Network address:</b> held briefly in memory to limit repeated sign-in and sign-up attempts.</li>
+    </ul>
+
+    <h2>Why we use it</h2>
+    <p>To run your account, produce your results, apply plan limits, keep the service secure and answer your requests. We do not sell personal information, show advertising or use analytics trackers.</p>
+
+    <h2>Who receives it</h2>
+    <ul>
+      <li><b>Google Gemini API:</b> receives the text and pictures you submit and your settings in order to produce research and hooks. Google processes it under its Gemini API terms. Depending on the service tier in use, Google may use submitted content to improve its products, and human reviewers may see it. Do not submit confidential or sensitive personal information.</li>
+      <li><b>Apify and video platforms:</b> when an administrator asks the service to watch a saved reel, the reel's public link is sent to Apify to fetch the video, and the video is then sent to Google Gemini to describe it. The video is not kept; only the description is saved.</li>
+      <li><b>Google and YouTube search suggestions:</b> on plans with deep research, your topic (or the first line of a script) is sent to fetch popular related searches.</li>
+      <li><b>Video platforms:</b> when you press play on a reference video, the player loads from YouTube or Instagram, which receive your network address and may set their own cookies. Nothing loads from them before that.</li>
+      <li><b>Google Fonts:</b> your browser loads fonts from Google, which receives your network address in doing so.</li>
+      <li><b>Hosting providers</b> that run the service for us, and authorities where the law requires it.</li>
+    </ul>
+    <p>These providers may process information in countries other than your own.</p>
+
+    <h2>Cookies and browser storage</h2>
+    <p>One essential cookie keeps you signed in for up to 30 days. Your browser also remembers your currency choice and studio settings. We set no advertising or tracking cookies.</p>
+
+    <h2>How long we keep it</h2>
+    <p>Until you delete it. Deleting a run erases its text and results; only the date is kept so monthly limits stay accurate. Deleting your account removes your profile and run history. Backup copies may persist for a limited period before being overwritten.</p>
+
+    <h2>Your choices and rights</h2>
+    <ul>
+      <li>Download your data from <b>Account</b> in the studio.</li>
+      <li>Delete a single run from its result page, or your whole account from <b>Account</b>.</li>
+      <li>Ask us to correct your details, or raise a concern or grievance about how your data is handled.</li>
+      <li>Depending on where you live, including under India's Digital Personal Data Protection Act and the EU and UK GDPR, you may have further rights, including the right to complain to your data protection authority.</li>
+    </ul>
+
+    <h2>Age</h2>
+    <p>The service is meant for people aged 18 or older.</p>
+
+    <h2>Changes and contact</h2>
+    <p>We will update the date above when this policy changes. For any privacy request, {{CONTACT}}.</p>
+  </main>
+
+{{FOOTER}}
+</body>
+</html>
