@@ -2,3 +2,5 @@
 data/
 node_modules/
 *.log
+hostinger-env.txt
+deploy-env/
